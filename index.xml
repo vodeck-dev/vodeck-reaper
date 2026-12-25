@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="VODeck REAPER Bridge" commit="v2.0.0">
+  <category name="Game Audio / Dialogue">
+    <reapack name="VODeck_Import_And_Sync.lua" type="script" desc="VODeck: Import &amp; Sync Dialogue Take Lanes (.rpp)">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}
+\f0 Two-way REAPER 7 bridge for VODeck (https://vodeck.dev). Pulls active VODeck dialogue projects as stacked take-lane .rpp sessions and syncs active take selections and edge trims back over localhost.\par
+}]]></description>
+        <link rel="website">https://vodeck.dev/?utm_source=reapack&amp;utm_medium=readme&amp;utm_campaign=exp_sidecars</link>
+      </metadata>
+      <version name="2.0.0" author="VODeck" time="2026-12-25T00:00:00Z">
+        <changelog><![CDATA[v2.0.0 release: aligned ReaScript header and ReaPack metadata with VODeck v2.0.0; two-way localhost .rpp export and take-lane/trim sync on :17835 (override with VODECK_URL).]]></changelog>
+        <source main="main">https://raw.githubusercontent.com/vodeck-dev/vodeck-reaper/main/VODeck_Import_And_Sync.lua</source>
+      </version>
+    </reapack>
+  </category>
+</index>
